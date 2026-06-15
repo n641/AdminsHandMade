@@ -1,0 +1,54 @@
+/**
+ * Design tokens — derived from the HandMade-v2 Figma auth screens
+ * (file hm0W9uCfNmA3TjsqAXNM33; nodes 1:9 / 1:464 / 1:531).
+ *
+ * Figma hard-codes hex values with no published variables, so these names are
+ * the single source of truth for the app. Tailwind v4 turns each token into a
+ * utility (e.g. `--color-ink` → `bg-ink` / `text-ink` / `border-ink`).
+ * When the canonical HandMade_Design_Tokens.md surfaces, reconcile it here only.
+ */
+@theme {
+  /* Surfaces */
+  --color-blush: #fff0ee; /* illustration / aside panel */
+  --color-canvas: #fff8f7; /* form-side background */
+  --color-surface: #ffffff; /* cards */
+
+  /* Text */
+  --color-ink: #251817; /* headings */
+  --color-ink-muted: #59413e; /* body, labels, footnotes */
+  --color-placeholder: #6b7280; /* input placeholders */
+
+  /* Fields */
+  --color-field: #fff8f7; /* input fill (login) */
+  --color-field-alt: #fff0ee; /* input fill (forgot / reset) */
+  --color-line: #e0bfbb; /* input border */
+  --color-line-soft: #f6ddda; /* card border */
+
+  /* Actions */
+  --color-primary: #ff6b5e; /* coral CTA (login) */
+  --color-primary-ink: #6d0005; /* coral CTA label */
+  --color-brand: #ae3029; /* brand red CTA + links */
+  --color-teal: #006b5e; /* secondary link (forgot password) */
+
+  /* Feedback */
+  --color-danger: #b91c1c;
+  --color-danger-surface: #fef2f2;
+  --color-success: #047857;
+  --color-success-surface: #ecfdf5;
+
+  /* Typography */
+  --font-sans: 'Nunito Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: 'Cairo Variable', 'Nunito Sans Variable', ui-sans-serif, sans-serif;
+
+  /* Radii */
+  --radius-field: 0.75rem; /* 12px */
+  --radius-input: 1.25rem; /* 20px */
+  --radius-card: 2rem; /* 32px */
+  --radius-card-lg: 2.5rem; /* 40px */
+
+  /* Elevation */
+  --shadow-card: 0 12px 20px rgba(37, 24, 23, 0.06);
+  --shadow-card-sm: 0 8px 15px rgba(0, 0, 0, 0.04);
+  --shadow-button: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-pill: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
