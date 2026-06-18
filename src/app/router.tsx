@@ -5,7 +5,18 @@ import { ResetPasswordPage } from '@/features/auth/pages/ResetPasswordPage'
 import { RedirectIfAuthenticated } from '@/features/auth/guards/RedirectIfAuthenticated'
 import { RequireRole } from '@/features/auth/guards/RequireRole'
 import { ROLES } from '@/features/auth/types'
-import { PlaceholderPage } from '@/features/dashboard/PlaceholderPage'
+import { AdminLayout } from '@/components/layout/AdminLayout'
+import { PlaceholderSection } from '@/components/layout/PlaceholderSection'
+import { DashboardPage } from '@/features/super-admin/dashboard/DashboardPage'
+import { OrdersPage } from '@/features/super-admin/orders/OrdersPage'
+import { ProvidersPage } from '@/features/super-admin/providers/ProvidersPage'
+import { CreateProviderPage } from '@/features/super-admin/providers/CreateProviderPage'
+import { ApplicationsPage } from '@/features/super-admin/applications/ApplicationsPage'
+import { CategoriesPage } from '@/features/super-admin/categories/CategoriesPage'
+import { BannersPage } from '@/features/super-admin/banners/BannersPage'
+import { UsersPage } from '@/features/super-admin/users/UsersPage'
+import { ProviderLayout } from '@/features/provider/ProviderLayout'
+import { DashboardPage as ProviderDashboardPage } from '@/features/provider/dashboard/DashboardPage'
 
 export const router = createBrowserRouter([
   {
@@ -20,11 +31,47 @@ export const router = createBrowserRouter([
   { path: '/reset-password', element: <ResetPasswordPage /> },
   {
     element: <RequireRole allow={[ROLES.SUPERADMIN]} />,
-    children: [{ path: '/admin/*', element: <PlaceholderPage title="Super Admin" /> }],
+    children: [
+      {
+        path: '/admin',
+        element: <AdminLayout />,
+        children: [
+          { index: true, element: <Navigate to="dashboard" replace /> },
+          { path: 'dashboard', element: <DashboardPage /> },
+          { path: 'orders', element: <OrdersPage /> },
+          { path: 'payments', element: <PlaceholderSection titleKey="nav.payments" /> },
+          { path: 'providers', element: <ProvidersPage /> },
+          { path: 'providers/new', element: <CreateProviderPage /> },
+          { path: 'applications', element: <ApplicationsPage /> },
+          { path: 'categories', element: <CategoriesPage /> },
+          { path: 'banners', element: <BannersPage /> },
+          { path: 'users', element: <UsersPage /> },
+          { path: 'settings', element: <PlaceholderSection titleKey="nav.settings" /> },
+          { path: '*', element: <Navigate to="/admin/dashboard" replace /> },
+        ],
+      },
+    ],
   },
   {
     element: <RequireRole allow={[ROLES.PROVIDER]} />,
-    children: [{ path: '/provider/*', element: <PlaceholderPage title="Provider" /> }],
+    children: [
+      {
+        path: '/provider',
+        element: <ProviderLayout />,
+        children: [
+          { index: true, element: <Navigate to="dashboard" replace /> },
+          { path: 'dashboard', element: <ProviderDashboardPage /> },
+          { path: 'products', element: <PlaceholderSection ns="provider" titleKey="nav.products" /> },
+          { path: 'products/new', element: <PlaceholderSection ns="provider" titleKey="sidebar.newListing" /> },
+          { path: 'orders', element: <PlaceholderSection ns="provider" titleKey="nav.orders" /> },
+          { path: 'payments', element: <PlaceholderSection ns="provider" titleKey="nav.payments" /> },
+          { path: 'reviews', element: <PlaceholderSection ns="provider" titleKey="nav.reviews" /> },
+          { path: 'settings', element: <PlaceholderSection ns="provider" titleKey="nav.settings" /> },
+          { path: 'help', element: <PlaceholderSection ns="provider" titleKey="sidebar.help" /> },
+          { path: '*', element: <Navigate to="/provider/dashboard" replace /> },
+        ],
+      },
+    ],
   },
   { path: '/', element: <Navigate to="/login" replace /> },
   { path: '*', element: <Navigate to="/login" replace /> },

@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "subtitle": "بوابة البائع"
+  },
+  "nav": {
+    "label": "تنقل البائع",
+    "menu": "فتح القائمة",
+    "dashboard": "لوحة التحكم",
+    "products": "منتجاتي",
+    "orders": "الطلبات",
+    "payments": "مدفوعات للتحقق",
+    "reviews": "التقييمات",
+    "settings": "إعدادات المتجر"
+  },
+  "common": {
+    "close": "إغلاق"
+  },
+  "sidebar": {
+    "newListing": "منتج جديد",
+    "help": "مركز المساعدة",
+    "logout": "تسجيل الخروج"
+  },
+  "topbar": {
+    "searchPlaceholder": "ابحث في الطلبات والمنتجات…",
+    "searchLabel": "بحث",
+    "notifications": "الإشعارات",
+    "help": "المساعدة",
+    "role": "بائع فئة فضية"
+  },
+  "states": {
+    "comingSoon": "هذا القسم قيد الإنشاء.",
+    "error": {
+      "title": "تعذّر تحميل لوحة التحكم",
+      "message": "حدث خطأ أثناء تحميل بيانات متجرك.",
+      "retry": "إعادة المحاولة"
+    }
+  },
+  "dashboard": {
+    "welcomeTitle": "مرحبًا بعودتك أيها الحرفي!",
+    "welcomeSubtitle": "إليك ما يحدث في متجرك اليوم.",
+    "kpiLabel": "نظرة عامة على المتجر",
+    "kpi": {
+      "pendingOrders": "طلبات قيد الانتظار",
+      "receiptsToVerify": "إيصالات للتحقق",
+      "totalSales": "إجمالي المبيعات (ج.م)",
+      "activeProducts": "المنتجات النشطة",
+      "newCount": "{{n}} جديد",
+      "priority": "أولوية"
+    },
+    "salesOverview": "نظرة عامة على المبيعات",
+    "weekly": "أسبوعي",
+    "monthly": "شهري",
+    "topProducts": "أفضل المنتجات",
+    "salesCount": "{{n}} مبيعة",
+    "price": "{{amount}} ج.م",
+    "viewAllInventory": "عرض كل المخزون",
+    "recentOrders": "أحدث الطلبات",
+    "downloadCsv": "تنزيل CSV",
+    "viewAllOrders": "عرض كل الطلبات",
+    "orders": {
+      "cols": { "id": "رقم الطلب", "customer": "العميل", "amount": "المبلغ", "status": "الحالة", "action": "إجراء" },
+      "status": { "pending": "قيد الانتظار", "paid": "مدفوع", "shipped": "تم الشحن" },
+      "view": "عرض الطلب {{ref}}"
+    }
+  }
+}

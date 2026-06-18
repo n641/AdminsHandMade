@@ -29,12 +29,18 @@
   --color-primary-ink: #6d0005; /* coral CTA label */
   --color-brand: #ae3029; /* brand red CTA + links */
   --color-teal: #006b5e; /* secondary link (forgot password) */
+  --color-teal-ink: #007164; /* teal text on mint surfaces */
+  --color-mint: #79f7e1; /* fresh accent — KPI icon tints, "success" badges */
 
   /* Feedback */
   --color-danger: #b91c1c;
   --color-danger-surface: #fef2f2;
   --color-success: #047857;
   --color-success-surface: #ecfdf5;
+  --color-positive: #16a34a; /* upward KPI trend */
+  --color-warning: #c79200; /* amber — "pending / priority" badges */
+  --color-warning-ink: #7b5800; /* amber badge label */
+  --color-urgent: #ba1a1a; /* "urgent / dispute" badge label */
 
   /* Typography */
   --font-sans: 'Nunito Sans Variable', ui-sans-serif, system-ui, sans-serif;
@@ -42,7 +48,9 @@
 
   /* Radii */
   --radius-field: 0.75rem; /* 12px */
+  --radius-tile: 1.25rem; /* 20px — KPI cards, icon tiles */
   --radius-input: 1.25rem; /* 20px */
+  --radius-panel: 1.5rem; /* 24px — dashboard section cards */
   --radius-card: 2rem; /* 32px */
   --radius-card-lg: 2.5rem; /* 40px */
 

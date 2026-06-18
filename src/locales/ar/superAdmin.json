@@ -1,0 +1,291 @@
+{
+  "brand": {
+    "title": "هاند ميد",
+    "subtitle": "المشرف العام"
+  },
+  "nav": {
+    "label": "تنقل المشرف العام",
+    "menu": "فتح القائمة",
+    "dashboard": "لوحة التحكم",
+    "orders": "كل الطلبات",
+    "payments": "كل المدفوعات",
+    "providers": "البائعون",
+    "applications": "طلبات الانضمام",
+    "categories": "الفئات",
+    "banners": "البانرات",
+    "users": "المستخدمون",
+    "settings": "الإعدادات"
+  },
+  "profile": {
+    "title": "ملف المشرف",
+    "logout": "تسجيل الخروج"
+  },
+  "topbar": {
+    "searchPlaceholder": "ابحث في الطلبات والبائعين…",
+    "searchLabel": "بحث",
+    "notifications": "الإشعارات",
+    "help": "المساعدة",
+    "role": "المشرف العام"
+  },
+  "common": {
+    "prev": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "filters": "تصفية",
+    "export": "تصدير",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "save": "حفظ التغييرات"
+  },
+  "intro": {
+    "title": "مرحبًا بعودتك أيها المشرف!",
+    "subtitle": "إليك ما يحدث على منصة هاند ميد اليوم.",
+    "generateReport": "إنشاء تقرير"
+  },
+  "units": {
+    "egp": "ج.م"
+  },
+  "kpi": {
+    "sectionLabel": "نظرة عامة على المنصة",
+    "totalOrders": "إجمالي الطلبات",
+    "totalPayments": "إجمالي المدفوعات",
+    "platformRevenue": "إيرادات المنصة",
+    "activeProviders": "البائعون النشطون",
+    "pendingApps": "طلبات قيد الانتظار",
+    "ordersTrend": "{{pct}}٪ مقارنة بالشهر الماضي",
+    "paymentsTrend": "نمو {{pct}}٪",
+    "commissionFee": "عمولة {{pct}}٪",
+    "providersNew": "+{{n}} هذا الأسبوع",
+    "requiresAttention": "بحاجة إلى مراجعة"
+  },
+  "revenue": {
+    "title": "نمو الإيرادات",
+    "subtitle": "اتجاهات إيرادات المنصة الشهرية ({{year}})",
+    "range": { "6m": "٦ أشهر", "1y": "سنة", "all": "الكل" }
+  },
+  "spotlight": {
+    "title": "تحت الأضواء",
+    "subtitle": "حرفيون انضموا حديثًا ويحققون رواجًا.",
+    "viewAll": "عرض كل الطلبات"
+  },
+  "activity": {
+    "title": "آخر نشاط على المنصة",
+    "filter": "تصفية",
+    "download": "تصدير",
+    "viewAll": "عرض كل نشاط المنصة",
+    "cols": { "type": "نوع النشاط", "user": "المستخدم / البائع", "date": "التاريخ", "status": "الحالة", "action": "إجراء" }
+  },
+  "activityType": {
+    "provider_application": "طلب بائع جديد",
+    "payment_verified": "تم التحقق من الدفع",
+    "refund_requested": "طلب استرداد"
+  },
+  "activityAction": {
+    "provider_application": "مراجعة",
+    "payment_verified": "تفاصيل",
+    "refund_requested": "نزاع"
+  },
+  "status": {
+    "pending_review": "بانتظار المراجعة",
+    "completed": "مكتمل",
+    "urgent": "عاجل"
+  },
+  "orders": {
+    "title": "كل الطلبات",
+    "subtitle": "إدارة ومتابعة معاملات العملاء عبر جميع الحرفيين.",
+    "totalOrders": "إجمالي الطلبات",
+    "statsLabel": "مؤشرات الطلبات",
+    "exportCsv": "تصدير CSV",
+    "viewDetails": "عرض التفاصيل",
+    "filters": {
+      "search": "تصفية الطلبات",
+      "searchPlaceholder": "تصفية حسب البائع…",
+      "statusLabel": "تصفية حسب الحالة",
+      "allStatuses": "كل الحالات"
+    },
+    "cols": { "ref": "رقم الطلب", "date": "التاريخ", "buyer": "المشتري", "provider": "البائع", "total": "الإجمالي", "status": "الحالة", "actions": "إجراءات" },
+    "status": { "pending": "قيد الانتظار", "verified": "تم التحقق", "completed": "مكتمل", "rejected": "مرفوض" },
+    "pagination": "عرض {{from}}–{{to}} من {{total}} طلب",
+    "empty": { "title": "لا توجد طلبات", "description": "لا توجد طلبات تطابق عوامل التصفية الحالية." },
+    "stats": {
+      "avgValue": "متوسط قيمة الطلب",
+      "avgValueTrend": "+{{pct}}٪ هذا الشهر",
+      "verificationRate": "معدل التحقق",
+      "verificationHint": "كفاءة عالية",
+      "pendingProcessing": "قيد المعالجة",
+      "ordersUnit": "طلب",
+      "pendingHint": "{{n}} يتطلب إجراءً"
+    }
+  },
+  "providers": {
+    "title": "إدارة البائعين",
+    "subtitle": "أدِر حرفيي السوق ومتاجرهم.",
+    "create": "إنشاء بائع",
+    "statsLabel": "إحصاءات البائعين",
+    "idPrefix": "المعرّف: {{code}}",
+    "stats": { "total": "إجمالي البائعين", "activeNow": "النشطون الآن", "pendingReview": "قيد المراجعة", "newThisMonth": "جدد هذا الشهر" },
+    "tabs": { "all": "الكل", "artisan": "حرفيون", "workshops": "ورش" },
+    "cols": { "store": "الشعار واسم المتجر", "owner": "اسم المالك", "category": "الفئة", "products": "المنتجات", "status": "الحالة", "actions": "إجراءات" },
+    "status": { "active": "نشط", "inactive": "غير نشط", "pending": "قيد الانتظار" },
+    "actions": { "openStore": "فتح المتجر", "activate": "تفعيل البائع", "deactivate": "إيقاف البائع" },
+    "empty": { "title": "لا يوجد بائعون", "description": "أنشئ بائعًا للبدء." },
+    "pagination": "عرض {{from}}–{{to}} من {{total}} بائع"
+  },
+  "createProvider": {
+    "title": "إنشاء بائع جديد",
+    "subtitle": "أضف حرفيًا أو ورشة جديدة إلى السوق.",
+    "backToList": "العودة إلى القائمة",
+    "sections": { "owner": "بيانات المالك", "store": "بيانات المتجر", "financials": "البيانات المالية" },
+    "fields": {
+      "ownerName": "اسم المالك",
+      "email": "البريد الإلكتروني",
+      "storeName": "اسم المتجر",
+      "category": "الفئة",
+      "whatsapp": "رقم واتساب",
+      "bankDetails": "تفاصيل التحويل / البنك"
+    },
+    "placeholders": {
+      "ownerName": "مثال: أحمد خليل",
+      "email": "ahmed@example.com",
+      "storeName": "مثال: ورشة فخار القاهرة",
+      "category": "اختر فئة",
+      "whatsapp": "123 456 7890",
+      "bankDetails": "أدخل اسم البنك أو IBAN أو رقم الحساب أو تفاصيل المحفظة…"
+    },
+    "hints": { "bankDetails": "ستُستخدم هذه البيانات في التحويلات الأسبوعية التلقائية." },
+    "categories": {
+      "pottery": "فخار",
+      "textiles": "منسوجات",
+      "jewelry": "مجوهرات",
+      "woodwork": "أعمال خشبية",
+      "home_decor": "ديكور منزلي",
+      "leather": "جلود"
+    },
+    "submit": "إنشاء بائع",
+    "cancel": "إلغاء",
+    "validation": {
+      "ownerName": "أدخل اسم المالك.",
+      "emailRequired": "البريد الإلكتروني مطلوب.",
+      "emailInvalid": "أدخل بريدًا إلكترونيًا صحيحًا.",
+      "storeName": "أدخل اسم المتجر.",
+      "category": "اختر فئة.",
+      "whatsapp": "أدخل رقم واتساب صحيحًا.",
+      "bankDetails": "أدخل تفاصيل التحويل/البنك."
+    }
+  },
+  "applications": {
+    "title": "طلبات الشركاء",
+    "subtitle": "راجع وأدِر طلبات الحرفيين للانضمام إلى السوق.",
+    "statsLabel": "إحصاءات الطلبات",
+    "tabs": { "pending": "قيد الانتظار", "approved": "مقبولة", "rejected": "مرفوضة" },
+    "stats": {
+      "awaiting": "بانتظار المراجعة",
+      "activePartners": "شركاء نشطون",
+      "growth": "النمو الشهري",
+      "avgResponse": "متوسط وقت الرد",
+      "days": "{{n}} يوم"
+    },
+    "proposedStore": "المتجر المقترح",
+    "category": "الفئة",
+    "aboutMaker": "نبذة عن الحرفي",
+    "portfolio": "أبرز الأعمال",
+    "approve": "قبول",
+    "reject": "رفض",
+    "view": "عرض الطلب",
+    "pagination": "عرض {{from}}–{{to}} من {{total}} طلب",
+    "empty": { "title": "لا شيء للمراجعة", "description": "لا توجد طلبات في هذا التبويب." }
+  },
+  "categories": {
+    "title": "إدارة الفئات",
+    "subtitle": "نظّم وحدّد هيكل كتالوج السوق.",
+    "addNew": "إضافة فئة جديدة",
+    "statsLabel": "إحصاءات الفئات",
+    "stats": { "totalCategories": "إجمالي الفئات", "totalProducts": "إجمالي المنتجات", "activeDisplays": "العروض النشطة" },
+    "cols": { "icon": "الأيقونة", "name": "اسم الفئة (إنجليزي / عربي)", "products": "عدد المنتجات", "status": "الحالة", "actions": "إجراءات" },
+    "productCount": "{{n}} منتج",
+    "status": { "active": "نشطة", "draft": "مسودة" },
+    "pagination": "عرض {{from}}–{{to}} من {{total}} عنصر",
+    "empty": { "title": "لا توجد فئات بعد", "description": "أضف فئة لتنظيم الكتالوج." },
+    "form": {
+      "addTitle": "إضافة فئة جديدة",
+      "editTitle": "تعديل الفئة",
+      "nameEn": "اسم الفئة (إنجليزي)",
+      "nameEnPlaceholder": "e.g. Ceramics",
+      "nameAr": "اسم الفئة (عربي)",
+      "nameArPlaceholder": "مثال: الخزف",
+      "image": "صورة الفئة",
+      "imageHint": "اضغط لرفع صورة",
+      "sortOrder": "ترتيب العرض",
+      "active": "نشطة",
+      "create": "إنشاء فئة"
+    }
+  },
+  "banners": {
+    "title": "إدارة البانرات",
+    "subtitle": "أدِر بانرات الصفحة الرئيسية والعروض الترويجية.",
+    "addNew": "إضافة بانر جديد",
+    "cols": { "order": "الترتيب", "details": "تفاصيل البانر", "destination": "الوجهة", "status": "الحالة", "actions": "إجراءات" },
+    "toggleLabel": "تبديل تفعيل «{{title}}»",
+    "pagination": "عرض {{shown}} من {{total}} بانر",
+    "empty": { "title": "لا توجد بانرات بعد", "description": "أضف بانرًا لعرضه على الصفحة الرئيسية." },
+    "status": { "active": "نشط", "inactive": "غير نشط" },
+    "tip": {
+      "title": "نصيحة: نسب الصور",
+      "body": "للحصول على أفضل النتائج على الجوال وسطح المكتب، استخدم نسبة 21:9 للبانرات الرئيسية مع توسيط نقاط التركيز."
+    },
+    "rotation": { "title": "التدوير التلقائي", "seconds": "{{n}} ث", "interval": "الفاصل الزمني" },
+    "form": {
+      "addTitle": "إضافة بانر جديد",
+      "editTitle": "تعديل البانر",
+      "image": "صورة البانر",
+      "imageHint": "اضغط لرفع صورة (يُفضّل 21:9)",
+      "bannerTitle": "العنوان",
+      "titlePlaceholder": "مثال: تخفيضات الفخار الشتوية",
+      "subtitle": "العنوان الفرعي",
+      "subtitlePlaceholder": "مثال: بانر عالي التحويل",
+      "destination": "رابط الوجهة",
+      "order": "الترتيب",
+      "active": "نشط",
+      "create": "إضافة بانر"
+    }
+  },
+  "users": {
+    "title": "إدارة المستخدمين",
+    "subtitle": "أشرف على جميع المستخدمين المسجّلين وأدوارهم ونشاطهم.",
+    "inviteAdmin": "دعوة مشرف جديد",
+    "statsLabel": "إحصاءات المستخدمين",
+    "stats": {
+      "total": "إجمالي المستخدمين",
+      "totalTrend": "+{{pct}}٪ هذا الشهر",
+      "activeProviders": "البائعون النشطون",
+      "verifiedBuyers": "المشترون الموثّقون",
+      "retention": "معدل الاحتفاظ {{pct}}٪",
+      "suspended": "الحسابات الموقوفة",
+      "requiresReview": "تتطلب مراجعة"
+    },
+    "filters": {
+      "search": "بحث المستخدمين",
+      "searchPlaceholder": "ابحث بالاسم أو البريد…",
+      "allRoles": "كل الأدوار",
+      "anyStatus": "أي حالة",
+      "roleLabel": "تصفية حسب الدور",
+      "statusLabel": "تصفية حسب الحالة",
+      "more": "مزيد من عوامل التصفية"
+    },
+    "cols": { "user": "المستخدم", "email": "البريد الإلكتروني", "role": "الدور", "status": "الحالة", "joined": "تاريخ الانضمام", "actions": "إجراءات" },
+    "roles": { "provider": "بائع", "buyer": "مشترٍ", "superadmin": "مشرف عام" },
+    "status": { "active": "نشط", "suspended": "موقوف" },
+    "actions": { "menu": "إجراءات لـ {{name}}" },
+    "pagination": "عرض {{from}}–{{to}} من {{total}} مستخدم",
+    "empty": { "title": "لا يوجد مستخدمون", "description": "لا يوجد مستخدمون يطابقون عوامل التصفية." }
+  },
+  "states": {
+    "comingSoon": "هذا القسم قيد الإنشاء.",
+    "error": {
+      "title": "تعذّر تحميل هذه الصفحة",
+      "message": "حدث خطأ أثناء تحميل بيانات المنصة.",
+      "retry": "إعادة المحاولة"
+    }
+  }
+}

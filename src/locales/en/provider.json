@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "subtitle": "Seller Portal"
+  },
+  "nav": {
+    "label": "Provider navigation",
+    "menu": "Open menu",
+    "dashboard": "Dashboard",
+    "products": "My Products",
+    "orders": "Orders",
+    "payments": "Payments to Verify",
+    "reviews": "Reviews",
+    "settings": "Store Settings"
+  },
+  "common": {
+    "close": "Close"
+  },
+  "sidebar": {
+    "newListing": "New Listing",
+    "help": "Help Center",
+    "logout": "Logout"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search orders, products…",
+    "searchLabel": "Search",
+    "notifications": "Notifications",
+    "help": "Help",
+    "role": "Silver Tier Seller"
+  },
+  "states": {
+    "comingSoon": "This section is coming soon.",
+    "error": {
+      "title": "Couldn't load your dashboard",
+      "message": "Something went wrong while loading your store data.",
+      "retry": "Try again"
+    }
+  },
+  "dashboard": {
+    "welcomeTitle": "Welcome back, Artisan!",
+    "welcomeSubtitle": "Here's what's happening with your store today.",
+    "kpiLabel": "Store overview",
+    "kpi": {
+      "pendingOrders": "Pending Orders",
+      "receiptsToVerify": "Receipts to Verify",
+      "totalSales": "Total Sales (EGP)",
+      "activeProducts": "Active Products",
+      "newCount": "{{n}} New",
+      "priority": "Priority"
+    },
+    "salesOverview": "Sales Overview",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "topProducts": "Top Products",
+    "salesCount": "{{n}} sales",
+    "price": "{{amount}} EGP",
+    "viewAllInventory": "View All Inventory",
+    "recentOrders": "Recent Orders",
+    "downloadCsv": "Download CSV",
+    "viewAllOrders": "View All Orders",
+    "orders": {
+      "cols": { "id": "Order ID", "customer": "Customer", "amount": "Amount", "status": "Status", "action": "Action" },
+      "status": { "pending": "Pending", "paid": "Paid", "shipped": "Shipped" },
+      "view": "View order {{ref}}"
+    }
+  }
+}

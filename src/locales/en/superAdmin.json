@@ -1,0 +1,291 @@
+{
+  "brand": {
+    "title": "HandMade",
+    "subtitle": "Super Admin"
+  },
+  "nav": {
+    "label": "Super Admin navigation",
+    "menu": "Open menu",
+    "dashboard": "Dashboard",
+    "orders": "All Orders",
+    "payments": "All Payments",
+    "providers": "Providers",
+    "applications": "Applications",
+    "categories": "Categories",
+    "banners": "Banners",
+    "users": "Users",
+    "settings": "Settings"
+  },
+  "profile": {
+    "title": "Admin Profile",
+    "logout": "Logout"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search orders, providers…",
+    "searchLabel": "Search",
+    "notifications": "Notifications",
+    "help": "Help",
+    "role": "Super Admin"
+  },
+  "common": {
+    "prev": "Previous page",
+    "next": "Next page",
+    "filters": "Filters",
+    "export": "Export",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save Changes"
+  },
+  "intro": {
+    "title": "Welcome back, Admin!",
+    "subtitle": "Here's what's happening with the HandMade platform today.",
+    "generateReport": "Generate Report"
+  },
+  "units": {
+    "egp": "EGP"
+  },
+  "kpi": {
+    "sectionLabel": "Platform overview",
+    "totalOrders": "Total Orders",
+    "totalPayments": "Total Payments",
+    "platformRevenue": "Platform Revenue",
+    "activeProviders": "Active Providers",
+    "pendingApps": "Pending Apps",
+    "ordersTrend": "{{pct}}% vs last month",
+    "paymentsTrend": "{{pct}}% growth",
+    "commissionFee": "{{pct}}% commission fee",
+    "providersNew": "+{{n}} new this week",
+    "requiresAttention": "Requires Attention"
+  },
+  "revenue": {
+    "title": "Revenue Growth",
+    "subtitle": "Monthly platform revenue trends ({{year}})",
+    "range": { "6m": "6M", "1y": "1Y", "all": "All" }
+  },
+  "spotlight": {
+    "title": "New Spotlight",
+    "subtitle": "Artisans who just joined and are trending.",
+    "viewAll": "View All Applications"
+  },
+  "activity": {
+    "title": "Recent Platform Activity",
+    "filter": "Filter",
+    "download": "Export",
+    "viewAll": "View All Platform Activity",
+    "cols": { "type": "Activity Type", "user": "User / Provider", "date": "Date", "status": "Status", "action": "Action" }
+  },
+  "activityType": {
+    "provider_application": "New Provider Application",
+    "payment_verified": "Payment Verified",
+    "refund_requested": "Refund Requested"
+  },
+  "activityAction": {
+    "provider_application": "Review",
+    "payment_verified": "Details",
+    "refund_requested": "Dispute"
+  },
+  "status": {
+    "pending_review": "Pending Review",
+    "completed": "Completed",
+    "urgent": "Urgent"
+  },
+  "orders": {
+    "title": "All Orders",
+    "subtitle": "Manage and monitor customer transactions across all artisans.",
+    "totalOrders": "Total Orders",
+    "statsLabel": "Order insights",
+    "exportCsv": "Export CSV",
+    "viewDetails": "View Details",
+    "filters": {
+      "search": "Filter orders",
+      "searchPlaceholder": "Filter by provider…",
+      "statusLabel": "Filter by status",
+      "allStatuses": "All Statuses"
+    },
+    "cols": { "ref": "Order Ref", "date": "Date", "buyer": "Buyer", "provider": "Provider", "total": "Total", "status": "Status", "actions": "Actions" },
+    "status": { "pending": "Pending", "verified": "Verified", "completed": "Completed", "rejected": "Rejected" },
+    "pagination": "Showing {{from}}–{{to}} of {{total}} orders",
+    "empty": { "title": "No orders found", "description": "No orders match the current filters." },
+    "stats": {
+      "avgValue": "Avg. Order Value",
+      "avgValueTrend": "+{{pct}}% this month",
+      "verificationRate": "Verification Rate",
+      "verificationHint": "High Efficiency",
+      "pendingProcessing": "Pending Processing",
+      "ordersUnit": "Orders",
+      "pendingHint": "{{n}} action required"
+    }
+  },
+  "providers": {
+    "title": "Providers Management",
+    "subtitle": "Manage your artisan marketplace sellers and their boutiques.",
+    "create": "Create Provider",
+    "statsLabel": "Provider stats",
+    "idPrefix": "ID: {{code}}",
+    "stats": { "total": "Total Providers", "activeNow": "Active Now", "pendingReview": "Pending Review", "newThisMonth": "New this Month" },
+    "tabs": { "all": "All", "artisan": "Artisan", "workshops": "Workshops" },
+    "cols": { "store": "Logo & Store Name", "owner": "Owner Name", "category": "Category", "products": "Products", "status": "Status", "actions": "Actions" },
+    "status": { "active": "Active", "inactive": "Inactive", "pending": "Pending" },
+    "actions": { "openStore": "Open store", "activate": "Activate provider", "deactivate": "Deactivate provider" },
+    "empty": { "title": "No providers found", "description": "Create a provider to get started." },
+    "pagination": "Showing {{from}}–{{to}} of {{total}} providers"
+  },
+  "createProvider": {
+    "title": "Create New Provider",
+    "subtitle": "Add a new artisan or workshop to the marketplace.",
+    "backToList": "Back to List",
+    "sections": { "owner": "Owner Information", "store": "Store Information", "financials": "Financials" },
+    "fields": {
+      "ownerName": "Owner Name",
+      "email": "Email Address",
+      "storeName": "Store Name",
+      "category": "Category",
+      "whatsapp": "WhatsApp Number",
+      "bankDetails": "Bank / Transfer Details"
+    },
+    "placeholders": {
+      "ownerName": "e.g. Ahmed Khalil",
+      "email": "ahmed@example.com",
+      "storeName": "e.g. Cairo Pottery Workshop",
+      "category": "Select a category",
+      "whatsapp": "123 456 7890",
+      "bankDetails": "Enter bank name, IBAN, account number, or mobile wallet details…"
+    },
+    "hints": { "bankDetails": "This information will be used for automated weekly payouts." },
+    "categories": {
+      "pottery": "Pottery",
+      "textiles": "Textiles",
+      "jewelry": "Jewelry",
+      "woodwork": "Woodwork",
+      "home_decor": "Home Decor",
+      "leather": "Leather"
+    },
+    "submit": "Create Provider",
+    "cancel": "Cancel",
+    "validation": {
+      "ownerName": "Enter the owner's name.",
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Enter a valid email address.",
+      "storeName": "Enter the store name.",
+      "category": "Select a category.",
+      "whatsapp": "Enter a valid WhatsApp number.",
+      "bankDetails": "Enter the transfer/bank details."
+    }
+  },
+  "applications": {
+    "title": "Partner Applications",
+    "subtitle": "Review and manage requests from artisans to join the marketplace.",
+    "statsLabel": "Application stats",
+    "tabs": { "pending": "Pending", "approved": "Approved", "rejected": "Rejected" },
+    "stats": {
+      "awaiting": "Awaiting Review",
+      "activePartners": "Active Partners",
+      "growth": "Growth MoM",
+      "avgResponse": "Avg. Response Time",
+      "days": "{{n}}d"
+    },
+    "proposedStore": "Proposed Store",
+    "category": "Category",
+    "aboutMaker": "About the Maker",
+    "portfolio": "Portfolio Highlights",
+    "approve": "Approve",
+    "reject": "Reject",
+    "view": "View application",
+    "pagination": "Showing {{from}}–{{to}} of {{total}} applications",
+    "empty": { "title": "Nothing to review", "description": "There are no applications in this tab." }
+  },
+  "categories": {
+    "title": "Categories Management",
+    "subtitle": "Organize and define the marketplace catalog structure.",
+    "addNew": "Add New Category",
+    "statsLabel": "Category stats",
+    "stats": { "totalCategories": "Total Categories", "totalProducts": "Total Products", "activeDisplays": "Active Displays" },
+    "cols": { "icon": "Icon", "name": "Category Name (EN / AR)", "products": "Product Count", "status": "Status", "actions": "Actions" },
+    "productCount": "{{n}} Products",
+    "status": { "active": "Active", "draft": "Draft" },
+    "pagination": "Showing {{from}}–{{to}} of {{total}} entries",
+    "empty": { "title": "No categories yet", "description": "Add a category to structure the catalog." },
+    "form": {
+      "addTitle": "Add New Category",
+      "editTitle": "Edit Category",
+      "nameEn": "Category Name (EN)",
+      "nameEnPlaceholder": "e.g. Ceramics",
+      "nameAr": "Category Name (AR)",
+      "nameArPlaceholder": "مثال: الخزف",
+      "image": "Category Image",
+      "imageHint": "Click to upload an image",
+      "sortOrder": "Sort Order",
+      "active": "Active",
+      "create": "Create Category"
+    }
+  },
+  "banners": {
+    "title": "Banners Management",
+    "subtitle": "Manage homepage hero sliders and promotional banners.",
+    "addNew": "Add New Banner",
+    "cols": { "order": "Order", "details": "Banner Details", "destination": "Destination", "status": "Status", "actions": "Actions" },
+    "toggleLabel": "Toggle “{{title}}” active",
+    "pagination": "Showing {{shown}} of {{total}} banners",
+    "empty": { "title": "No banners yet", "description": "Add a banner to feature on the homepage." },
+    "status": { "active": "Active", "inactive": "Inactive" },
+    "tip": {
+      "title": "Pro Tip: Image Ratios",
+      "body": "For the best results on mobile and desktop, use a 21:9 ratio for hero banners and ensure focal points are centered."
+    },
+    "rotation": { "title": "Auto-Rotation", "seconds": "{{n}}s", "interval": "Interval" },
+    "form": {
+      "addTitle": "Add New Banner",
+      "editTitle": "Edit Banner",
+      "image": "Banner Image",
+      "imageHint": "Click to upload an image (21:9 recommended)",
+      "bannerTitle": "Title",
+      "titlePlaceholder": "e.g. Winter Pottery Sale",
+      "subtitle": "Subtitle",
+      "subtitlePlaceholder": "e.g. High-conversion hero",
+      "destination": "Destination URL",
+      "order": "Order",
+      "active": "Active",
+      "create": "Add Banner"
+    }
+  },
+  "users": {
+    "title": "Users Management",
+    "subtitle": "Oversee all registered users, roles, and platform activity.",
+    "inviteAdmin": "Invite New Admin",
+    "statsLabel": "User stats",
+    "stats": {
+      "total": "Total Users",
+      "totalTrend": "+{{pct}}% this month",
+      "activeProviders": "Active Providers",
+      "verifiedBuyers": "Verified Buyers",
+      "retention": "{{pct}}% retention rate",
+      "suspended": "Suspended Accounts",
+      "requiresReview": "Requires review"
+    },
+    "filters": {
+      "search": "Search users",
+      "searchPlaceholder": "Search users by name, email…",
+      "allRoles": "All Roles",
+      "anyStatus": "Any Status",
+      "roleLabel": "Filter by role",
+      "statusLabel": "Filter by status",
+      "more": "More Filters"
+    },
+    "cols": { "user": "User", "email": "Email", "role": "Role", "status": "Status", "joined": "Joined Date", "actions": "Actions" },
+    "roles": { "provider": "Provider", "buyer": "Buyer", "superadmin": "Super Admin" },
+    "status": { "active": "Active", "suspended": "Suspended" },
+    "actions": { "menu": "Actions for {{name}}" },
+    "pagination": "Showing {{from}}–{{to}} of {{total}} users",
+    "empty": { "title": "No users found", "description": "No users match the current filters." }
+  },
+  "states": {
+    "comingSoon": "This section is coming soon.",
+    "error": {
+      "title": "Couldn't load this page",
+      "message": "Something went wrong while loading platform data.",
+      "retry": "Try again"
+    }
+  }
+}
