@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Plus, Pencil, Trash2, Image as ImageIcon } from 'lucide-react'
+// edit links to the shared product form in edit mode
 import { useTranslation } from 'react-i18next'
 import { cn } from '@/lib/cn'
 import { Card } from '@/components/ui/Card'
@@ -88,9 +89,9 @@ export function ProductsPage() {
       align: 'end',
       render: (p) => (
         <span className="flex items-center justify-end gap-1">
-          <button type="button" aria-label={t('products.actions.edit', { name: p.name })} className="flex size-9 items-center justify-center rounded-full text-teal transition-colors hover:bg-blush">
+          <Link to={`/provider/products/${p.id}/edit`} aria-label={t('products.actions.edit', { name: p.name })} className="flex size-9 items-center justify-center rounded-full text-teal transition-colors hover:bg-blush">
             <Pencil className="size-4" aria-hidden />
-          </button>
+          </Link>
           <button type="button" aria-label={t('products.actions.delete', { name: p.name })} className="flex size-9 items-center justify-center rounded-full text-brand transition-colors hover:bg-blush">
             <Trash2 className="size-4" aria-hidden />
           </button>

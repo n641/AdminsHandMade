@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Filter, Download } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Card } from '@/components/ui/Card'
@@ -107,9 +108,12 @@ export function OrdersPage() {
             </button>
           </span>
         ) : (
-          <button type="button" className="rounded-full border border-line px-4 py-1.5 text-sm font-semibold text-ink-muted transition-colors hover:bg-blush">
+          <Link
+            to={`/provider/orders/${o.id}`}
+            className="inline-block rounded-full border border-line px-4 py-1.5 text-sm font-semibold text-ink-muted transition-colors hover:bg-blush"
+          >
             {t('orders.viewDetails')}
-          </button>
+          </Link>
         ),
     },
   ]

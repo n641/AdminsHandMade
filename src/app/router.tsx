@@ -19,6 +19,11 @@ import { ProviderLayout } from '@/features/provider/ProviderLayout'
 import { DashboardPage as ProviderDashboardPage } from '@/features/provider/dashboard/DashboardPage'
 import { ProductsPage } from '@/features/provider/products/ProductsPage'
 import { OrdersPage as ProviderOrdersPage } from '@/features/provider/orders/OrdersPage'
+import { OrderDetailPage } from '@/features/provider/order-detail/OrderDetailPage'
+import { ProductFormPage } from '@/features/provider/product-form/ProductFormPage'
+import { PaymentsPage } from '@/features/provider/payments/PaymentsPage'
+import { ReviewsPage } from '@/features/provider/reviews/ReviewsPage'
+import { StoreSettingsPage } from '@/features/provider/store-settings/StoreSettingsPage'
 
 export const router = createBrowserRouter([
   {
@@ -64,11 +69,13 @@ export const router = createBrowserRouter([
           { index: true, element: <Navigate to="dashboard" replace /> },
           { path: 'dashboard', element: <ProviderDashboardPage /> },
           { path: 'products', element: <ProductsPage /> },
-          { path: 'products/new', element: <PlaceholderSection ns="provider" titleKey="sidebar.newListing" /> },
+          { path: 'products/new', element: <ProductFormPage /> },
+          { path: 'products/:productId/edit', element: <ProductFormPage /> },
           { path: 'orders', element: <ProviderOrdersPage /> },
-          { path: 'payments', element: <PlaceholderSection ns="provider" titleKey="nav.payments" /> },
-          { path: 'reviews', element: <PlaceholderSection ns="provider" titleKey="nav.reviews" /> },
-          { path: 'settings', element: <PlaceholderSection ns="provider" titleKey="nav.settings" /> },
+          { path: 'orders/:orderId', element: <OrderDetailPage /> },
+          { path: 'payments', element: <PaymentsPage /> },
+          { path: 'reviews', element: <ReviewsPage /> },
+          { path: 'settings', element: <StoreSettingsPage /> },
           { path: 'help', element: <PlaceholderSection ns="provider" titleKey="sidebar.help" /> },
           { path: '*', element: <Navigate to="/provider/dashboard" replace /> },
         ],
