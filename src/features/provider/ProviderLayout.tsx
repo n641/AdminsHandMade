@@ -4,12 +4,15 @@ import { useTranslation } from 'react-i18next'
 import { AppShell } from '@/components/layout/AppShell'
 import type { ShellConfig } from '@/components/layout/types'
 import { useAuth } from '@/features/auth/context/useAuth'
+import { useNotifications } from './notifications/hooks/useNotifications'
 import { providerNav } from './navigation'
 
 /** Provider shell — configures the shared responsive AppShell. */
 export function ProviderLayout() {
   const { t } = useTranslation('provider')
   const { signOut } = useAuth()
+  // Shared cache with the notifications page; drives the bell's unread dot.
+  const { data: notifications } = useNotifications()
 
   const config: ShellConfig = {
     navItems: providerNav.map((n) => ({ to: n.to, label: t(n.labelKey), icon: n.icon })),
@@ -18,6 +21,8 @@ export function ProviderLayout() {
     searchPlaceholder: t('topbar.searchPlaceholder'),
     searchLabel: t('topbar.searchLabel'),
     notificationsLabel: t('topbar.notifications'),
+    notificationsHref: '/provider/notifications',
+    notificationsUnread: notifications?.unreadCount ?? 0,
     helpLabel: t('topbar.help'),
     roleLabel: t('topbar.role'),
     menuLabel: t('nav.menu'),

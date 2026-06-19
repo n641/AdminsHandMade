@@ -1,4 +1,6 @@
 import { Menu, Search, Bell, HelpCircle } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { cn } from '@/lib/cn'
 import { IconButton } from '@/components/ui/IconButton'
 import { LanguageToggle } from '@/components/ui/LanguageToggle'
 import { useAuth } from '@/features/auth/context/useAuth'
@@ -32,9 +34,7 @@ export function AppTopBar({ config, onMenuClick }: { config: ShellConfig; onMenu
 
       <div className="flex items-center gap-2 sm:gap-3">
         <LanguageToggle className="hidden md:flex" />
-        <IconButton label={config.notificationsLabel}>
-          <Bell className="size-5" aria-hidden />
-        </IconButton>
+        <NotificationsBell config={config} />
         <IconButton label={config.helpLabel}>
           <HelpCircle className="size-5" aria-hidden />
         </IconButton>
@@ -47,5 +47,36 @@ export function AppTopBar({ config, onMenuClick }: { config: ShellConfig; onMenu
         </div>
       </div>
     </header>
+  )
+}
+
+/** Bell that links to the notifications screen (when configured) and shows an unread dot. */
+function NotificationsBell({ config }: { config: ShellConfig }) {
+  const hasUnread = (config.notificationsUnread ?? 0) > 0
+  const dot = hasUnread && (
+    <span className="absolute end-2 top-2 size-2 rounded-full bg-brand ring-2 ring-canvas" aria-hidden />
+  )
+
+  if (config.notificationsHref) {
+    return (
+      <Link
+        to={config.notificationsHref}
+        aria-label={config.notificationsLabel}
+        className={cn(
+          'relative flex size-10 items-center justify-center rounded-full text-ink-muted',
+          'transition-colors hover:bg-blush focus-visible:bg-blush',
+        )}
+      >
+        <Bell className="size-5" aria-hidden />
+        {dot}
+      </Link>
+    )
+  }
+
+  return (
+    <IconButton label={config.notificationsLabel} className="relative">
+      <Bell className="size-5" aria-hidden />
+      {dot}
+    </IconButton>
   )
 }

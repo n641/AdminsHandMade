@@ -272,6 +272,22 @@
       "story": { "title": "Tell Your Story", "body": "Your bio is your pitch. Mention your materials, process, and the inspiration behind your craft." }
     }
   },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "You have {{n}} unread notifications.",
+    "markAllRead": "Mark all as read",
+    "unread": "Unread",
+    "tabs": { "all": "All", "unread": "Unread" },
+    "empty": { "title": "You're all caught up", "description": "New activity on your store will show up here." },
+    "types": {
+      "new_order": { "title": "New order received", "body": "{{ref}} from {{buyer}}" },
+      "receipt_uploaded": { "title": "Payment receipt uploaded", "body": "A buyer uploaded a transfer receipt for {{ref}}." },
+      "new_review": { "title": "New review", "body": "A {{rating}}-star review on {{product}}." },
+      "out_of_stock": { "title": "Out of stock", "body": "{{product}} has sold out — restock to keep selling." },
+      "payment_verified": { "title": "Payment verified", "body": "Payment for {{ref}} was verified." },
+      "announcement": { "title": "Announcement", "body": "{{title}}" }
+    }
+  },
   "sidebar": {
     "newListing": "New Listing",
     "help": "Help Center",

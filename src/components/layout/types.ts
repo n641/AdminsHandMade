@@ -26,6 +26,10 @@ export interface ShellConfig {
   searchPlaceholder: string
   searchLabel: string
   notificationsLabel: string
+  /** When set, the bell becomes a link to this route. */
+  notificationsHref?: string
+  /** Unread count — drives the bell's dot (any value > 0 shows it). */
+  notificationsUnread?: number
   helpLabel: string
   roleLabel: string
   menuLabel: string

@@ -272,6 +272,22 @@
       "story": { "title": "احكِ قصتك", "body": "نبذتك هي رسالتك. اذكر موادك وطريقة صنعك والإلهام وراء حرفتك." }
     }
   },
+  "notifications": {
+    "title": "الإشعارات",
+    "subtitle": "لديك {{n}} إشعارات غير مقروءة.",
+    "markAllRead": "تعليم الكل كمقروء",
+    "unread": "غير مقروء",
+    "tabs": { "all": "الكل", "unread": "غير المقروءة" },
+    "empty": { "title": "لا جديد لديك", "description": "سيظهر هنا أي نشاط جديد على متجرك." },
+    "types": {
+      "new_order": { "title": "طلب جديد", "body": "{{ref}} من {{buyer}}" },
+      "receipt_uploaded": { "title": "تم رفع إيصال الدفع", "body": "رفع المشتري إيصال تحويل للطلب {{ref}}." },
+      "new_review": { "title": "تقييم جديد", "body": "تقييم بـ {{rating}} نجوم على {{product}}." },
+      "out_of_stock": { "title": "نفد المخزون", "body": "نفد {{product}} — أعد التزويد لمواصلة البيع." },
+      "payment_verified": { "title": "تم التحقق من الدفع", "body": "تم التحقق من دفع الطلب {{ref}}." },
+      "announcement": { "title": "إعلان", "body": "{{title}}" }
+    }
+  },
   "sidebar": {
     "newListing": "منتج جديد",
     "help": "مركز المساعدة",

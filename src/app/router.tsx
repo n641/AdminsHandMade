@@ -24,6 +24,7 @@ import { ProductFormPage } from '@/features/provider/product-form/ProductFormPag
 import { PaymentsPage } from '@/features/provider/payments/PaymentsPage'
 import { ReviewsPage } from '@/features/provider/reviews/ReviewsPage'
 import { StoreSettingsPage } from '@/features/provider/store-settings/StoreSettingsPage'
+import { NotificationsPage } from '@/features/provider/notifications/NotificationsPage'
 
 export const router = createBrowserRouter([
   {
@@ -76,6 +77,7 @@ export const router = createBrowserRouter([
           { path: 'payments', element: <PaymentsPage /> },
           { path: 'reviews', element: <ReviewsPage /> },
           { path: 'settings', element: <StoreSettingsPage /> },
+          { path: 'notifications', element: <NotificationsPage /> },
           { path: 'help', element: <PlaceholderSection ns="provider" titleKey="sidebar.help" /> },
           { path: '*', element: <Navigate to="/provider/dashboard" replace /> },
         ],
