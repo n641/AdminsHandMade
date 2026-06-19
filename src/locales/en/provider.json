@@ -13,7 +13,72 @@
     "settings": "Store Settings"
   },
   "common": {
-    "close": "Close"
+    "close": "Close",
+    "cancel": "Cancel",
+    "prev": "Previous page",
+    "next": "Next page",
+    "filters": "Filters",
+    "export": "Export"
+  },
+  "products": {
+    "title": "My Products",
+    "subtitle": "Manage your inventory and product listings ({{total}} total products)",
+    "add": "Add Product",
+    "statsLabel": "Inventory insights",
+    "filters": {
+      "search": "Search products",
+      "searchPlaceholder": "Search by product name or SKU…",
+      "allCategories": "All Categories",
+      "categoryLabel": "Filter by category",
+      "allStatuses": "All Status",
+      "statusLabel": "Filter by status"
+    },
+    "cols": { "image": "Image", "name": "Product Name", "category": "Category", "type": "Type", "price": "Price (EGP)", "stock": "Stock", "status": "Status", "actions": "Actions" },
+    "type": { "simple": "Simple", "variant": "Variant" },
+    "status": { "active": "Active", "out_of_stock": "Out of Stock", "draft": "Draft" },
+    "actions": { "edit": "Edit {{name}}", "delete": "Delete {{name}}" },
+    "pagination": "Showing {{from}}–{{to}} of {{total}} products",
+    "empty": { "title": "No products yet", "description": "Add your first product to start selling." },
+    "stats": {
+      "stockAlert": "Stock Alert",
+      "stockAlertValue": "{{n}} Items Low",
+      "performance": "Performance",
+      "performanceValue": "+{{pct}}% This Week",
+      "newOrders": "New Orders",
+      "newOrdersValue": "{{n}} Pending"
+    }
+  },
+  "orders": {
+    "title": "Manage Orders",
+    "subtitlePrefix": "You have",
+    "subtitleCount": "{{count}} active orders",
+    "subtitleSuffix": "that require attention.",
+    "confirm": "Confirm",
+    "reject": "Reject",
+    "viewDetails": "View Details",
+    "itemCount": "{{n}} Items",
+    "amount": "{{amount}} EGP",
+    "tabs": { "all": "All", "pending": "Pending", "confirmed": "Confirmed", "shipped": "Shipped", "completed": "Completed" },
+    "filters": { "paymentLabel": "Payment method", "allPayments": "All Payments" },
+    "payment": { "transfer": "Transfer", "cod": "Cash on Delivery" },
+    "cols": { "id": "Order ID", "date": "Date", "buyer": "Buyer", "items": "Items", "total": "Total", "status": "Status", "actions": "Actions" },
+    "status": { "pending": "Pending", "confirmed": "Confirmed", "shipped": "Shipped", "completed": "Completed", "rejected": "Rejected" },
+    "pagination": "Showing {{from}} to {{to}} of {{total}} orders",
+    "empty": { "title": "No orders here", "description": "No orders match this filter yet." },
+    "dialog": {
+      "confirm": {
+        "title": "Confirm Order {{ref}}?",
+        "body": "Confirm {{ref}} from {{buyer}}? The buyer will be notified.",
+        "confirm": "Confirm Order"
+      },
+      "reject": {
+        "title": "Reject Order {{ref}}?",
+        "body": "Reject {{ref}} from {{buyer}}? Let them know why.",
+        "confirm": "Reject Order",
+        "reasonLabel": "Reason for rejection",
+        "reasonPlaceholder": "e.g. Out of stock, unable to fulfill…"
+      }
+    }
   },
   "sidebar": {
     "newListing": "New Listing",

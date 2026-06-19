@@ -1,28 +1,28 @@
-import { useTranslation } from 'react-i18next'
-import { PageSkeleton } from '@/components/ui/PageSkeleton'
-import { ErrorState } from '@/components/ui/ErrorState'
-import { useProviderDashboard } from './hooks/useProviderDashboard'
-import { WelcomeSection } from './components/WelcomeSection'
-import { KpiCards } from './components/KpiCards'
-import { SalesOverviewChart } from './components/SalesOverviewChart'
-import { TopProducts } from './components/TopProducts'
-import { RecentOrdersTable } from './components/RecentOrdersTable'
+import { useTranslation } from "react-i18next";
+import { PageSkeleton } from "@/components/ui/PageSkeleton";
+import { ErrorState } from "@/components/ui/ErrorState";
+import { useProviderDashboard } from "./hooks/useProviderDashboard";
+import { WelcomeSection } from "./components/WelcomeSection";
+import { KpiCards } from "./components/KpiCards";
+import { SalesOverviewChart } from "./components/SalesOverviewChart";
+import { TopProducts } from "./components/TopProducts";
+import { RecentOrdersTable } from "./components/RecentOrdersTable";
 
 /** Provider landing (P-8, Figma 3:4153). */
 export function DashboardPage() {
-  const { t } = useTranslation('provider')
-  const { data, isPending, isError, refetch } = useProviderDashboard()
+  const { t } = useTranslation("provider");
+  const { data, isPending, isError, refetch } = useProviderDashboard();
 
-  if (isPending) return <PageSkeleton stats={4} />
+  if (isPending) return <PageSkeleton stats={4} />;
   if (isError || !data) {
     return (
       <ErrorState
-        title={t('states.error.title')}
-        message={t('states.error.message')}
-        retryLabel={t('states.error.retry')}
+        title={t("states.error.title")}
+        message={t("states.error.message")}
+        retryLabel={t("states.error.retry")}
         onRetry={() => void refetch()}
       />
-    )
+    );
   }
 
   return (
@@ -35,5 +35,5 @@ export function DashboardPage() {
       </div>
       <RecentOrdersTable orders={data.recentOrders} />
     </div>
-  )
+  );
 }

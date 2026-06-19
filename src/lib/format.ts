@@ -4,6 +4,11 @@ export function formatNumber(value: number, locale: string): string {
   return new Intl.NumberFormat(locale).format(value)
 }
 
+/** Money with two fraction digits, e.g. "450.00" / "3,200.00". */
+export function formatMoney(value: number, locale: string): string {
+  return new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)
+}
+
 /** Short month label from an ISO date, e.g. "Jan" / "ينا". */
 export function formatMonthShort(iso: string, locale: string): string {
   return new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(iso))

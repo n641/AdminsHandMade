@@ -17,6 +17,8 @@ import { BannersPage } from '@/features/super-admin/banners/BannersPage'
 import { UsersPage } from '@/features/super-admin/users/UsersPage'
 import { ProviderLayout } from '@/features/provider/ProviderLayout'
 import { DashboardPage as ProviderDashboardPage } from '@/features/provider/dashboard/DashboardPage'
+import { ProductsPage } from '@/features/provider/products/ProductsPage'
+import { OrdersPage as ProviderOrdersPage } from '@/features/provider/orders/OrdersPage'
 
 export const router = createBrowserRouter([
   {
@@ -61,9 +63,9 @@ export const router = createBrowserRouter([
         children: [
           { index: true, element: <Navigate to="dashboard" replace /> },
           { path: 'dashboard', element: <ProviderDashboardPage /> },
-          { path: 'products', element: <PlaceholderSection ns="provider" titleKey="nav.products" /> },
+          { path: 'products', element: <ProductsPage /> },
           { path: 'products/new', element: <PlaceholderSection ns="provider" titleKey="sidebar.newListing" /> },
-          { path: 'orders', element: <PlaceholderSection ns="provider" titleKey="nav.orders" /> },
+          { path: 'orders', element: <ProviderOrdersPage /> },
           { path: 'payments', element: <PlaceholderSection ns="provider" titleKey="nav.payments" /> },
           { path: 'reviews', element: <PlaceholderSection ns="provider" titleKey="nav.reviews" /> },
           { path: 'settings', element: <PlaceholderSection ns="provider" titleKey="nav.settings" /> },

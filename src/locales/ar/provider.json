@@ -13,7 +13,72 @@
     "settings": "إعدادات المتجر"
   },
   "common": {
-    "close": "إغلاق"
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "prev": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "filters": "تصفية",
+    "export": "تصدير"
+  },
+  "products": {
+    "title": "منتجاتي",
+    "subtitle": "أدِر مخزونك وقوائم منتجاتك ({{total}} منتج إجمالًا)",
+    "add": "إضافة منتج",
+    "statsLabel": "مؤشرات المخزون",
+    "filters": {
+      "search": "بحث المنتجات",
+      "searchPlaceholder": "ابحث باسم المنتج أو رمز SKU…",
+      "allCategories": "كل الفئات",
+      "categoryLabel": "تصفية حسب الفئة",
+      "allStatuses": "كل الحالات",
+      "statusLabel": "تصفية حسب الحالة"
+    },
+    "cols": { "image": "الصورة", "name": "اسم المنتج", "category": "الفئة", "type": "النوع", "price": "السعر (ج.م)", "stock": "المخزون", "status": "الحالة", "actions": "إجراءات" },
+    "type": { "simple": "بسيط", "variant": "متعدد" },
+    "status": { "active": "نشط", "out_of_stock": "نفد المخزون", "draft": "مسودة" },
+    "actions": { "edit": "تعديل {{name}}", "delete": "حذف {{name}}" },
+    "pagination": "عرض {{from}}–{{to}} من {{total}} منتج",
+    "empty": { "title": "لا توجد منتجات بعد", "description": "أضف أول منتج لتبدأ البيع." },
+    "stats": {
+      "stockAlert": "تنبيه المخزون",
+      "stockAlertValue": "{{n}} أصناف منخفضة",
+      "performance": "الأداء",
+      "performanceValue": "+{{pct}}٪ هذا الأسبوع",
+      "newOrders": "طلبات جديدة",
+      "newOrdersValue": "{{n}} قيد الانتظار"
+    }
+  },
+  "orders": {
+    "title": "إدارة الطلبات",
+    "subtitlePrefix": "لديك",
+    "subtitleCount": "{{count}} طلبًا نشطًا",
+    "subtitleSuffix": "تتطلب انتباهك.",
+    "confirm": "تأكيد",
+    "reject": "رفض",
+    "viewDetails": "عرض التفاصيل",
+    "itemCount": "{{n}} أصناف",
+    "amount": "{{amount}} ج.م",
+    "tabs": { "all": "الكل", "pending": "قيد الانتظار", "confirmed": "مؤكد", "shipped": "تم الشحن", "completed": "مكتمل" },
+    "filters": { "paymentLabel": "طريقة الدفع", "allPayments": "كل طرق الدفع" },
+    "payment": { "transfer": "تحويل", "cod": "الدفع عند الاستلام" },
+    "cols": { "id": "رقم الطلب", "date": "التاريخ", "buyer": "المشتري", "items": "الأصناف", "total": "الإجمالي", "status": "الحالة", "actions": "إجراءات" },
+    "status": { "pending": "قيد الانتظار", "confirmed": "مؤكد", "shipped": "تم الشحن", "completed": "مكتمل", "rejected": "مرفوض" },
+    "pagination": "عرض {{from}} إلى {{to}} من {{total}} طلب",
+    "empty": { "title": "لا توجد طلبات هنا", "description": "لا توجد طلبات تطابق هذه التصفية بعد." },
+    "dialog": {
+      "confirm": {
+        "title": "تأكيد الطلب {{ref}}؟",
+        "body": "تأكيد {{ref}} من {{buyer}}؟ سيتم إخطار المشتري.",
+        "confirm": "تأكيد الطلب"
+      },
+      "reject": {
+        "title": "رفض الطلب {{ref}}؟",
+        "body": "رفض {{ref}} من {{buyer}}؟ وضّح السبب لهم.",
+        "confirm": "رفض الطلب",
+        "reasonLabel": "سبب الرفض",
+        "reasonPlaceholder": "مثال: نفد المخزون، تعذّر التنفيذ…"
+      }
+    }
   },
   "sidebar": {
     "newListing": "منتج جديد",
